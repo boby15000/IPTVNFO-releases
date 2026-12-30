@@ -1,0 +1,26 @@
+name: Ménage des anciennes versions
+
+on:
+  workflow_dispatch: # lancement manuel uniquement
+
+permissions:
+  contents: write
+
+jobs:
+  menage:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      GARDER: 3 # nombre de versions récentes à conserver
+    steps:
+      - name: Supprimer les anciennes versions et leurs tags
+        run: |
+          gh release list --limit 200 --json tagName,publishedAt \
+            --jq "sort_by(.publishedAt) | reverse | .[$GARDER:] | .[].tagName" > anciennes.txt
+          echo "$(wc -l < anciennes.txt) version(s) à supprimer"
+          while read -r tag; do
+            echo "Suppression de $tag"
+            gh release delete "$tag" --yes --cleanup-tag < /dev/null
+            sleep 1
+          done < anciennes.txt
