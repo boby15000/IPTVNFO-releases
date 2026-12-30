@@ -130,4 +130,4 @@ Au lancement suivant, un rapport s'affiche avec le bouton **Copier le rapport** 
 
 Cette application utilise l'API de TMDB, mais n'est ni approuvée ni certifiée par TMDB.
 
-Créé par **Nicolas Fourgheon**.
+Créé par **Nicolas**.
