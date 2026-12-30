@@ -4,7 +4,7 @@
 
 **Lecteur IPTV gratuit pour Android TV et smartphone**
 
-Vos chaînes, films et séries rangés automatiquement, dans une interface simple et claire.
+Ajoutez votre abonnement : vos chaînes, films et séries se rangent tout seuls, dans une interface simple et claire.
 
 [![Dernière version](https://img.shields.io/github/v/release/boby15000/IPTVNFO-releases?label=derni%C3%A8re%20version&color=2f9bff)](https://github.com/boby15000/IPTVNFO-releases/releases/latest)
 ![Android](https://img.shields.io/badge/Android-6.0%2B-3ddc84?logo=android&logoColor=white)
@@ -35,6 +35,7 @@ Vous êtes seul responsable de la légalité des contenus auxquels vous accédez
 
 ### Regarder
 - **Direct** avec logos et programme en cours (guide TV trouvé automatiquement)
+- **Téléchargement** des films et épisodes, à retrouver dans l'onglet **Téléchargés**
 - **Replay** avec **recherche d'émission sur toutes les chaînes**
 - **Séries** : choix de la saison, reprise de lecture, **épisode suivant automatique** après un décompte de 5 s
 - **Radios** françaises regroupées par marque (NRJ → NRJ Hits, NRJ Dance…), les plus connues en premier
@@ -43,7 +44,7 @@ Vous êtes seul responsable de la légalité des contenus auxquels vous accédez
 - Lecteur natif Android (HEVC, 4K, son Dolby), **VLC** en option, **Chromecast** sur smartphone
 
 ### Pour toute la famille
-- **Profils** avec **profils enfants** (seulement les contenus autorisés) et **code parent**
+- **Profils** avec **profils enfants** (contenus adaptés à l'âge : -10, -12, -16 ou -18 ans) et **code parent**
 - **Ma liste**, **historique** et **reprise de lecture**
 - Rappel avant l'**échéance de l'abonnement**
 
@@ -55,15 +56,22 @@ Vous êtes seul responsable de la légalité des contenus auxquels vous accédez
 
 ## 📥 Installation
 
+| Appareil | Fichier à télécharger |
+|---|---|
+| Smartphone Android | **`IPTVNFO-x.y.z.apk`** |
+| Android TV | **`IPTVNFO-TV-x.y.z.apk`** |
+
+*(x.y.z = numéro de version. Android 6.0 ou plus récent.)*
+
 ### Sur smartphone Android
-1. Ouvrez la page [**Dernière version**](https://github.com/boby15000/IPTVNFO-releases/releases/latest) et téléchargez **`IPTVNFO-x.y.z.apk`** (x.y.z = numéro de version).
+1. Ouvrez la page [**Dernière version**](https://github.com/boby15000/IPTVNFO-releases/releases/latest) et téléchargez **`IPTVNFO-x.y.z.apk`**.
 2. Ouvrez le fichier téléchargé.
 3. Si Android le demande, autorisez l'installation d'applications depuis cette source, puis touchez **Installer**.
 
 ### Sur Android TV
-- **Avec l'appli « Downloader »** (gratuite sur le Play Store de la TV) : saisissez l'adresse ci-dessous, puis touchez le fichier `IPTVNFO-x.y.z.apk` dans la liste :
+- **Avec l'appli « Downloader »** (gratuite sur le Play Store de la TV) : saisissez l'adresse ci-dessous, puis touchez le fichier `IPTVNFO-TV-x.y.z.apk` dans la liste :
   `https://github.com/boby15000/IPTVNFO-releases/releases/latest`
-- **Ou avec une clé USB** : copiez `IPTVNFO-x.y.z.apk` dessus, puis ouvrez-le avec un gestionnaire de fichiers sur la TV.
+- **Ou avec une clé USB** : copiez `IPTVNFO-TV-x.y.z.apk` dessus, puis ouvrez-le avec un gestionnaire de fichiers sur la TV.
 
 ### Premier lancement
 1. Choisissez votre profil.
@@ -82,9 +90,9 @@ Vos profils, playlists et réglages sont conservés.
 
 ## 🔒 Confidentialité
 
-- Vos identifiants et votre historique restent **uniquement sur votre appareil**.
+- Vos identifiants et votre historique sont enregistrés **sur votre appareil**.
 - Aucun compte à créer, aucune publicité, aucun suivi.
-- L'appli contacte seulement votre fournisseur IPTV et, pour les compléments (logos de radios, bandes-annonces), des services publics comme YouTube.
+- L'appli contacte votre fournisseur IPTV et, pour les compléments, des services publics : TMDB (informations sur les films et séries), YouTube (bandes-annonces), Wikipédia, Radio Browser (logos des radios) et GitHub (mises à jour).
 
 ---
 
@@ -119,5 +127,7 @@ Au lancement suivant, un rapport s'affiche avec le bouton **Copier le rapport** 
 ## 📄 Licence
 
 **Gratuite, usage non commercial.** La revente ou la distribution payante de l'appli est interdite.
+
+Cette application utilise l'API de TMDB, mais n'est ni approuvée ni certifiée par TMDB.
 
 Créé par **Nicolas Fourgheon**.
